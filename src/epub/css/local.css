@@ -134,3 +134,10 @@ footer{
 strong strong{
 	font-weight: bold;
 }
+
+#the-dormouse-and-the-doctor > p:last-child,
+#vespers > p:first-of-type,
+#vespers > p:last-child,
+#nursery-chairs > p{
+	font-style: italic;
+}
